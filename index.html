@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YEON 연 School · Корейский с Нилуфар</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:88%;max-width:1160px;background:#fcf8f1;color:#203f36;font:17px/1.6 Arial,sans-serif}header,footer{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ced4ca;padding:24px 0}strong{font: bold 24px Georgia}button,a{cursor:pointer;color:inherit;font:inherit;text-decoration:none}button{border:1px solid;border-radius:40px;padding:6px 18px;background:none}button:hover,a:hover{background:#995063;color:white}main{display:grid;grid-template-columns:55% 45%;align-items:center;padding:6vw 0}h1,h2{font:normal clamp(44px,6vw,86px)/1.09 Georgia,serif;letter-spacing:-.04em;margin:20px 0}h2{font-size:36px}small{color:#93465b;letter-spacing:.15em;font-size:12px}p{max-width:510px}a{display:inline-block;background:#203f36;color:white;border-radius:40px;padding:14px 26px;margin-top:12px}svg{width:100%}section{border-top:1px solid #ced4ca;padding:32px 0 54px}details{padding:17px 0;border-bottom:1px solid #ced4ca}summary{cursor:pointer;font-size:21px}footer{font-size:14px}html:lang(ko){word-break:keep-all} @media(max-width:720px){main{grid-template-columns:auto;padding-top:44px}svg{width:80%;margin:20px auto 0}strong{font-size:20px}}
+</style></head><body>
+<header><strong>YEON 연 School</strong><button id="lang" onclick="toggle()">한국어</button></header>
+<main><div><small>KOREAN EDUCATION STUDIO</small>
+<h1 data-ko="한국어로 이어지는 인연">Корейский для живого общения</h1>
+<p data-ko="안녕하세요! 2017년부터 한국어를 가르치고 있는 닐루파르입니다. 일상 속 대화를 통해 한국어 표현과 그 안에 담긴 문화를 함께 배워 봐요.">안녕하세요! Я Нилуфар. Преподаю корейский с 2017 года. На занятиях разбираем реальные разговоры и учимся понимать, что собеседник имеет в виду.</p>
+<a href="#lesson" data-ko="미니 수업 체험하기 ↓">Попробовать мини-урок ↓</a></div>
+<svg viewBox="0 0 460 460" aria-label="연" role="img">
+<circle cx="230" cy="226" r="210" fill="#f5e4dc"/>
+<circle cx="230" cy="226" r="196" fill="none" stroke="#cfa495"/>
+<text x="230" y="177" text-anchor="middle" font-size="110" fill="#944e61" font-family="serif">연</text>
+<g stroke="#974b5b" stroke-width="1.4" fill="#f1b7be">
+<path id="petal" d="M230 343Q145 287 230 203Q315 287 230 343Z" transform="rotate(-65 230 343)"/>
+<use href="#petal" transform="translate(460) scale(-1 1)"/>
+<path id="inner" fill="#f8ced0" d="M230 343Q134 318 151 224Q248 251 230 343Z"/>
+<use href="#inner" transform="translate(460) scale(-1 1)"/>
+<path fill="#fff6ea" d="M230 343Q156 282 230 195Q304 282 230 343Z"/>
+</g><path stroke="#996572" fill="none" d="M109 355H351M148 366H312M197 377H263"/></svg></main>
+<section id="lesson"><small>01 / 미니 수업</small><h2>밥 한번 먹어요!</h2>
+<p data-ko="오랜만에 만난 지인이 헤어지면서 이렇게 말했어요. 정말 약속을 잡자는 뜻일까요?">В конце случайной встречи знакомая говорит «Давай как-нибудь поедим вместе!» Вы уже договорились о встрече?</p>
+<details><summary data-ko="해설과 대화 예시 보기">Узнать ответ и посмотреть диалог</summary>
+<p data-ko="아직 약속이 잡힌 건 아니에요. 반가운 마음을 표현하는 인사일 수도 있어요. 정말 만나고 싶다면 구체적인 날짜를 제안해 보세요.">Пока нет. Так могут просто тепло попрощаться. Если хочется встретиться, предложи конкретный день.</p>
+<b>— 좋아요! 다음 주 금요일 어때요?</b><br><span data-ko="— 좋아요. 그날 점심 같이 먹어요!">— Давай! Как насчёт следующей пятницы?</span></details></section>
+<section><small>02 / YEON</small><h2 data-ko="왜 ‘연’인가요?">Почему «연»?</h2><p data-ko="제가 좋아하는 단어 ‘인연’과 꽃 ‘연꽃’에서 한 글자씩 따왔어요. 한국어를 통해 여러분과도 좋은 인연을 맺고 싶어요.">В названии встретились два моих любимых слова. 인연 — связь между людьми, а 연꽃 — лотос. Надеюсь, благодаря корейскому у нас с тобой тоже появится своя история.</p></section>
+<footer>YEON 연 School <span data-ko="한국어교원 2급 · 이화여대 석사">한국어교원 2급 · Ewha MA</span></footer>
+<script>
+function toggle(){
+const root=document.documentElement,ko=root.lang==='ru';
+root.lang=ko?'ko':'ru';
+document.querySelectorAll('[data-ko]').forEach(el=>{
+el.dataset.ru??=el.textContent;
+el.textContent=ko?el.dataset.ko:el.dataset.ru
+});
+document.getElementById('lang').textContent=ko?'Русский':'한국어'
+}
+</script></body></html>
